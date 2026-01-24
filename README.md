@@ -18,6 +18,7 @@ Rather than focusing only on prediction accuracy, this project emphasizes proper
 - **Frequency:** Weekly (Mon–Fri prices aggregated)
 - **Time Range:** 1985 – 2026
 - **Target Variable:** Weekly average oil price
+- link : https://www.eia.gov/dnav/pet/hist/rwtcW.htm
 
 The raw data was originally provided in a weekly wide format with daily prices. It was carefully cleaned, reshaped, and aggregated to form a consistent time series suitable for forecasting.
 
@@ -80,29 +81,7 @@ The final model was deployed as an interactive **Streamlit web application**.
 - Feature-consistent inference pipeline
 - Cached model loading for performance
 - User-controlled forecast horizon (1–52 weeks)
-- Interactive visualization of predictions
-
-
-
----
-oil-price-forecast/
-│
-├── app.py # Streamlit application
-├── model.pkl # Trained Random Forest model
-├── requirements.txt # Project dependencies
-├── README.md # Project documentation
-├── data/
-│ └── processed_data.csv # Final dataset with features
-├── src/
-│ ├── preprocessing.py # Feature engineering utilities
-│ └── prediction.py # Forecasting logic
-
-
-
-
-
-## 🗂️ Project Structure
-
+- Interactive visualization of prediction
 
 ---
 
@@ -137,5 +116,6 @@ If you have feedback or questions about this project, feel free to reach out or 
 ---
 
 ⭐ If you found this project interesting, feel free to star the repository!
+
 
 
