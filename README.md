@@ -82,11 +82,7 @@ The final model was deployed as an interactive **Streamlit web application**.
 - User-controlled forecast horizon (1–52 weeks)
 - Interactive visualization of predictions
 
-The application is hosted using:
-- **GitHub (code repository)**
-- **Streamlit Cloud (free public hosting)**
 
-🔗 **Live App:** https://<YOUR-STREAMLIT-APP-URL>.streamlit.app  
 
 ---
 oil-price-forecast/
@@ -129,15 +125,7 @@ oil-price-forecast/
 
 ---
 
-## 📄 Future Improvements
 
-- Add XGBoost or LightGBM for further performance gains.
-- Incorporate external macroeconomic indicators (USD index, inflation).
-- Add confidence intervals to forecasts.
-- Implement walk-forward (rolling) validation.
-- Enhance UI with additional analytics.
-
----
 
 ## 📬 Contact
 
@@ -146,3 +134,4 @@ If you have feedback or questions about this project, feel free to reach out or 
 ---
 
 ⭐ If you found this project interesting, feel free to star the repository!
+
