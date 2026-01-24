@@ -98,6 +98,9 @@ oil-price-forecast/
 │ └── prediction.py # Forecasting logic
 
 
+
+
+
 ## 🗂️ Project Structure
 
 
@@ -134,4 +137,5 @@ If you have feedback or questions about this project, feel free to reach out or 
 ---
 
 ⭐ If you found this project interesting, feel free to star the repository!
+
 
